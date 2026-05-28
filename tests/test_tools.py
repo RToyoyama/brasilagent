@@ -1,5 +1,5 @@
 from brasilagent.tools.bcb import buscar_selic, buscar_ipca
-from brasilagent.tools.ibge import buscar_pib_ibge, buscar_populacao_ibge
+from brasilagent.tools.ibge import buscar_pib_ibge
 
 def test_buscar_selic_retorna_dados():
     resultado = buscar_selic.invoke({

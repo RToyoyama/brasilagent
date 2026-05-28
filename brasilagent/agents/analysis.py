@@ -2,7 +2,8 @@ from langchain_groq import ChatGroq
 from langchain_core.messages import HumanMessage, SystemMessage
 from brasilagent.schemas.state import BrasilAgentState
 from dotenv import load_dotenv
-import os, json
+import os
+import json
 
 load_dotenv()
 
